@@ -5,7 +5,7 @@
 (function (root) {
 'use strict';
 const D = root.KT_DATA;
-const { TILE, MAP } = D;
+const { TILE, MAP, PLAYER } = D;
 const canvas = document.getElementById('game');
 const ctx = canvas.getContext('2d');
 let cam = { x: 0, y: 0 };
