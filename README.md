@@ -8,6 +8,9 @@ Explore a haunted mansion, find keys and four relics, and leave by the front doo
 
 **Play it:** https://manor-of-four-relics.vercel.app
 
+
+![manor-of-four-relics Architecture](docs/architecture.svg)
+
 ## Features
 
 - **A real mansion to explore** — 7 named rooms in a 34×25-tile
